@@ -1,0 +1,4 @@
+string command
+bool is_egpsr
+---
+string response
